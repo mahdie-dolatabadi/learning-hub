@@ -1,0 +1,11 @@
+record_id,model_name,task,dataset,accuracy,f1_score,parameters_m,inference_ms,year,architecture,description,source,is_synthetic
+M001,ResNet50,Image Classification,ImageNet,76.1,0.758,25.6,12.5,2016,CNN,A deep residual convolutional neural network using skip connections.,synthetic_demo,True
+M002,EfficientNet-B0,Image Classification,ImageNet,77.1,0.769,5.3,8.2,2019,CNN,"A lightweight CNN using compound scaling to balance model depth, width and resolution.",synthetic_demo,True
+M003,MobileNetV3,Image Classification,ImageNet,75.2,0.749,5.4,5.1,2019,CNN,An efficient mobile architecture designed for low computational cost.,synthetic_demo,True
+M004,ViT-B/16,Image Classification,ImageNet,81.8,0.816,86.6,18.4,2020,Vision Transformer,A transformer-based vision model that processes images as sequences of patches.,synthetic_demo,True
+M005,DenseNet121,Image Classification,ImageNet,74.9,0.747,8.0,10.2,2017,CNN,A densely connected convolutional network that reuses features across layers.,synthetic_demo,True
+M006,ResNet18,Image Classification,CIFAR-10,94.2,0.941,11.7,3.8,2016,CNN,A compact residual network suitable for image classification.,synthetic_demo,True
+M007,UNet,Image Segmentation,DRIVE,95.0,0.824,31.0,15.0,2015,CNN,An encoder-decoder architecture with skip connections for biomedical image segmentation.,synthetic_demo,True
+M008,DeepLabV3,Image Segmentation,Cityscapes,92.1,0.811,42.0,22.0,2017,CNN,A semantic segmentation architecture using atrous convolution and spatial pyramid pooling.,synthetic_demo,True
+M009,Faster R-CNN,Object Detection,COCO,40.2,0.39,41.0,45.0,2015,CNN,A two-stage object detection model using a region proposal network.,synthetic_demo,True
+M010,YOLOv8,Object Detection,COCO,37.3,0.365,11.2,8.0,2023,CNN,A real-time object detection architecture designed for efficient inference.,synthetic_demo,True
